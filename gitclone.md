@@ -1,6 +1,6 @@
 # Iniciar un proyecto desde Git
 
-(recordar que primero tienen que tener instalado el toolset [Toolset](https://github.com/malaniz/cursoAngular/wiki/toolset)
+### Recordar que primero tienen que tener instalado el toolset [Toolset] (https://github.com/malaniz/cursoAngular/wiki/toolset)
 
 1. Clonar el proyecto:
 `git clone url-proyecto`
